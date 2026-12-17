@@ -4,8 +4,9 @@
 
 - **Location:** Third Wave Coffee, Centonic, Vashi, Navi Mumbai
 - **Date:** 17 December 2026
-- **Observation period:** 4:40 PM – 5:00 PM IST
-- **Duration:** 20 minutes
+- **Initial data collection:** Approximately 3:45 PM IST
+- **Follow-up observation period:** 4:40 PM – 5:00 PM IST
+- **Follow-up duration:** 20 minutes
 - **Total seats observed:** 20
 - **Method:** Direct observation and an informal customer interview
 
@@ -86,7 +87,11 @@ alongside descriptive occupancy statistics.
 
 ## 6. Photographic Evidence
 
-Photographs captured during the observation period on 17 December 2026.
+The photographs were captured during the follow-up observation
+period on 17 December 2026 to document the café environment
+and seating arrangement.
+
+The CSV dataset represents the initial observation snapshot.
 Original capture timestamps are preserved in the image metadata.
 
 - [Observation Photograph 1](photos/observation_1.HEIC)
