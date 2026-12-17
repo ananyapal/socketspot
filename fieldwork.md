@@ -1,12 +1,11 @@
-# Fieldwork — SocketSpot
+# Fieldwork
 
 ## 1. Observation Details
 
 - **Location:** Third Wave Coffee, Centonic, Vashi, Navi Mumbai
 - **Date:** 17 December 2026
-- **Initial data collection:** Approximately 3:45 PM IST
-- **Follow-up observation period:** 4:40 PM – 5:00 PM IST
-- **Follow-up duration:** 20 minutes
+- **Initial observation time:** Approximately 3:45 PM IST
+- **Time spent at the café:** Over 20 minutes
 - **Total seats observed:** 20
 - **Method:** Direct observation and an informal customer interview
 
@@ -87,12 +86,7 @@ alongside descriptive occupancy statistics.
 
 ## 6. Photographic Evidence
 
-The photographs were captured during the follow-up observation
-period on 17 December 2026 to document the café environment
-and seating arrangement.
-
-The CSV dataset represents the initial observation snapshot.
-Original capture timestamps are preserved in the image metadata.
+The following photographs were taken during my visit to document the café seating arrangement and charging facilities.
 
 - [Observation Photograph 1](photos/observation_1.HEIC)
 - [Observation Photograph 2](photos/observation_2.HEIC)

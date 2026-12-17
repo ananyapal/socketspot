@@ -8,7 +8,7 @@ SocketSpot helps a café customer decide where to sit or move when their laptop 
 
 At Third Wave Coffee in Vashi, Navi Mumbai, on 17 December 2026, Divyankush, a data analyst, described taking a seat without power on busy days and moving later when a socket became available.
 
-The [20-seat snapshot](data.csv) was recorded around 3:45 PM IST. The [fieldwork notes and photographs](fieldwork.md) document the visit, including the 4:40–5:00 PM follow-up. See [research.md](research.md) for the comparison with existing tools.
+I recorded the [20-seat snapshot](data.csv) at approximately 3:45 PM IST. The [fieldwork notes and photographs](fieldwork.md) document my visit to the café. See [research.md](research.md) for the comparison with existing tools.
 
 | Seating group | Occupied | Occupancy |
 |---|---:|---:|
